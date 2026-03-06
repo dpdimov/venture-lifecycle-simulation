@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.DS_Store
+*.pdf
+
+# Unreferenced result runs (incomplete)
+results/20260302_205115_*

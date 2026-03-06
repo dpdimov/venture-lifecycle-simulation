@@ -1,0 +1,127 @@
+{
+  "turn": 8,
+  "scenario": "baseline_saas",
+  "startups": {
+    "Nova AI": {
+      "name": "Nova AI",
+      "entrepreneur_id": "entrepreneur_1",
+      "cash": 1614121.9120070385,
+      "burn_rate": 154000.0,
+      "product_quality": 0.4499999999999999,
+      "market_traction": 0.27604,
+      "team_size": 5,
+      "valuation": 1585542.422806384,
+      "total_funding_received": 1800000.0,
+      "runway_months": 31.443933350786466,
+      "is_alive": true,
+      "death_turn": null,
+      "exit_turn": null
+    },
+    "DataForge": {
+      "name": "DataForge",
+      "entrepreneur_id": "entrepreneur_2",
+      "cash": 986873.010477318,
+      "burn_rate": 114000.0,
+      "product_quality": 0.29999999999999993,
+      "market_traction": 0.15373000000000003,
+      "team_size": 5,
+      "valuation": 1213263.287505777,
+      "total_funding_received": 1100000.0,
+      "runway_months": 25.97034238098205,
+      "is_alive": true,
+      "death_turn": null,
+      "exit_turn": null
+    },
+    "CloudPilot": {
+      "name": "CloudPilot",
+      "entrepreneur_id": "entrepreneur_3",
+      "cash": 931552.0703592855,
+      "burn_rate": 114000.0,
+      "product_quality": 0.30000000000000004,
+      "market_traction": 0.15573,
+      "team_size": 5,
+      "valuation": 1221198.304387805,
+      "total_funding_received": 1050000.0,
+      "runway_months": 24.514528167349617,
+      "is_alive": true,
+      "death_turn": null,
+      "exit_turn": null
+    }
+  },
+  "investors": {
+    "investor_1": {
+      "investor_id": "investor_1",
+      "name": "Apex Ventures",
+      "capital_available": 4550000.0,
+      "capital_deployed": 450000.0,
+      "ownership_stakes": {
+        "Nova AI": 0.05631161245333334,
+        "DataForge": 0.13930912597408077,
+        "CloudPilot": 0.10715283168719912
+      },
+      "portfolio_value": 389157.95496702136
+    },
+    "investor_2": {
+      "investor_id": "investor_2",
+      "name": "Horizon Capital",
+      "capital_available": 2450000.0,
+      "capital_deployed": 2550000.0,
+      "ownership_stakes": {
+        "Nova AI": 0.7278488116348315,
+        "DataForge": 0.42047685216868674,
+        "CloudPilot": 0.3353604374113195
+      },
+      "portfolio_value": 2073725.8937439558
+    },
+    "investor_3": {
+      "investor_id": "investor_3",
+      "name": "Steadfast Partners",
+      "capital_available": 4050000.0,
+      "capital_deployed": 950000.0,
+      "ownership_stakes": {
+        "DataForge": 0.21130216854531594,
+        "CloudPilot": 0.22502451129900913,
+        "Nova AI": 0.17394787095578387
+      },
+      "portfolio_value": 806966.44406768
+    }
+  },
+  "customers": {
+    "customer_1": {
+      "customer_id": "customer_1",
+      "name": "MegaCorp",
+      "satisfaction": 0.4274999999999999,
+      "adoption_levels": {
+        "Nova AI": 0.02399999999999998,
+        "DataForge": 0.0,
+        "CloudPilot": 0.019000000000000024
+      },
+      "switching_cost": 0.007280000000000002,
+      "budget_remaining": 335839.91821373237
+    },
+    "customer_2": {
+      "customer_id": "customer_2",
+      "name": "GrowthStartup",
+      "satisfaction": 0.4525,
+      "adoption_levels": {
+        "Nova AI": 0.346,
+        "DataForge": 0.0,
+        "CloudPilot": 0.0
+      },
+      "switching_cost": 0.11664,
+      "budget_remaining": 284258.9416269032
+    },
+    "customer_3": {
+      "customer_id": "customer_3",
+      "name": "SteadyOps",
+      "satisfaction": 0.4324999999999999,
+      "adoption_levels": {
+        "Nova AI": 0.05599999999999998,
+        "DataForge": 0.0019999999999999966,
+        "CloudPilot": 0.0
+      },
+      "switching_cost": 0.01608,
+      "budget_remaining": 331354.14731572237
+    }
+  }
+}

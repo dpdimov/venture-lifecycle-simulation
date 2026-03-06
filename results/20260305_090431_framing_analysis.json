@@ -1,0 +1,193 @@
+{
+  "entrepreneur_1": {
+    "entrepreneur_id": "entrepreneur_1",
+    "startup_name": "Nova AI",
+    "frequency": {
+      "impact": 6,
+      "collective": 1,
+      "call_to_action": 6,
+      "visionary": 1
+    },
+    "percentage": {
+      "impact": 0.429,
+      "collective": 0.071,
+      "call_to_action": 0.429,
+      "visionary": 0.071
+    },
+    "total_uses": 14,
+    "num_turns": 7,
+    "shifts": [
+      {
+        "from_turn": 1,
+        "to_turn": 2,
+        "old": [
+          "call_to_action",
+          "impact"
+        ],
+        "new": [
+          "call_to_action",
+          "visionary"
+        ]
+      },
+      {
+        "from_turn": 2,
+        "to_turn": 3,
+        "old": [
+          "call_to_action",
+          "visionary"
+        ],
+        "new": [
+          "collective",
+          "impact"
+        ]
+      },
+      {
+        "from_turn": 3,
+        "to_turn": 4,
+        "old": [
+          "collective",
+          "impact"
+        ],
+        "new": [
+          "call_to_action",
+          "impact"
+        ]
+      }
+    ]
+  },
+  "entrepreneur_2": {
+    "entrepreneur_id": "entrepreneur_2",
+    "startup_name": "DataForge",
+    "frequency": {
+      "impact": 7,
+      "collective": 0,
+      "call_to_action": 1,
+      "visionary": 5
+    },
+    "percentage": {
+      "impact": 0.538,
+      "collective": 0.0,
+      "call_to_action": 0.077,
+      "visionary": 0.385
+    },
+    "total_uses": 13,
+    "num_turns": 7,
+    "shifts": [
+      {
+        "from_turn": 1,
+        "to_turn": 2,
+        "old": [
+          "impact"
+        ],
+        "new": [
+          "impact",
+          "visionary"
+        ]
+      },
+      {
+        "from_turn": 2,
+        "to_turn": 3,
+        "old": [
+          "impact",
+          "visionary"
+        ],
+        "new": [
+          "call_to_action",
+          "impact"
+        ]
+      },
+      {
+        "from_turn": 3,
+        "to_turn": 4,
+        "old": [
+          "call_to_action",
+          "impact"
+        ],
+        "new": [
+          "impact",
+          "visionary"
+        ]
+      }
+    ]
+  },
+  "entrepreneur_3": {
+    "entrepreneur_id": "entrepreneur_3",
+    "startup_name": "CloudPilot",
+    "frequency": {
+      "impact": 7,
+      "collective": 3,
+      "call_to_action": 1,
+      "visionary": 3
+    },
+    "percentage": {
+      "impact": 0.5,
+      "collective": 0.214,
+      "call_to_action": 0.071,
+      "visionary": 0.214
+    },
+    "total_uses": 14,
+    "num_turns": 7,
+    "shifts": [
+      {
+        "from_turn": 1,
+        "to_turn": 2,
+        "old": [
+          "collective",
+          "impact"
+        ],
+        "new": [
+          "call_to_action",
+          "impact"
+        ]
+      },
+      {
+        "from_turn": 2,
+        "to_turn": 3,
+        "old": [
+          "call_to_action",
+          "impact"
+        ],
+        "new": [
+          "collective",
+          "impact"
+        ]
+      },
+      {
+        "from_turn": 3,
+        "to_turn": 4,
+        "old": [
+          "collective",
+          "impact"
+        ],
+        "new": [
+          "impact",
+          "visionary"
+        ]
+      },
+      {
+        "from_turn": 5,
+        "to_turn": 6,
+        "old": [
+          "impact",
+          "visionary"
+        ],
+        "new": [
+          "collective",
+          "impact"
+        ]
+      },
+      {
+        "from_turn": 6,
+        "to_turn": 7,
+        "old": [
+          "collective",
+          "impact"
+        ],
+        "new": [
+          "impact",
+          "visionary"
+        ]
+      }
+    ]
+  }
+}

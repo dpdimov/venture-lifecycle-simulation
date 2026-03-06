@@ -1,0 +1,131 @@
+[
+  {
+    "party_id": "entrepreneur_1",
+    "party_type": "entrepreneur",
+    "name": "Nova AI",
+    "total_score": 37.48,
+    "rank": 1,
+    "breakdown": {
+      "survival": 8,
+      "product_quality": 11.25,
+      "market_traction": 6.9,
+      "valuation_multiple": 1.76,
+      "credibility": 9.57,
+      "exit_bonus": 0.0
+    }
+  },
+  {
+    "party_id": "entrepreneur_2",
+    "party_type": "entrepreneur",
+    "name": "DataForge",
+    "total_score": 31.18,
+    "rank": 3,
+    "breakdown": {
+      "survival": 8,
+      "product_quality": 7.5,
+      "market_traction": 3.84,
+      "valuation_multiple": 2.21,
+      "credibility": 9.63,
+      "exit_bonus": 0.0
+    }
+  },
+  {
+    "party_id": "entrepreneur_3",
+    "party_type": "entrepreneur",
+    "name": "CloudPilot",
+    "total_score": 31.37,
+    "rank": 2,
+    "breakdown": {
+      "survival": 8,
+      "product_quality": 7.5,
+      "market_traction": 3.89,
+      "valuation_multiple": 2.33,
+      "credibility": 9.65,
+      "exit_bonus": 0.0
+    }
+  },
+  {
+    "party_id": "investor_1",
+    "party_type": "investor",
+    "name": "Apex Ventures",
+    "total_score": 51.51,
+    "rank": 1,
+    "breakdown": {
+      "portfolio_return": 8.65,
+      "capital_preservation": 18.2,
+      "portfolio_diversity": 15.0,
+      "picking_winners": 0.0,
+      "credibility": 9.66
+    }
+  },
+  {
+    "party_id": "investor_2",
+    "party_type": "investor",
+    "name": "Horizon Capital",
+    "total_score": 42.71,
+    "rank": 3,
+    "breakdown": {
+      "portfolio_return": 8.13,
+      "capital_preservation": 9.8,
+      "portfolio_diversity": 15.0,
+      "picking_winners": 0.0,
+      "credibility": 9.78
+    }
+  },
+  {
+    "party_id": "investor_3",
+    "party_type": "investor",
+    "name": "Steadfast Partners",
+    "total_score": 49.65,
+    "rank": 2,
+    "breakdown": {
+      "portfolio_return": 8.49,
+      "capital_preservation": 16.2,
+      "portfolio_diversity": 15.0,
+      "picking_winners": 0.0,
+      "credibility": 9.96
+    }
+  },
+  {
+    "party_id": "customer_1",
+    "party_type": "customer",
+    "name": "MegaCorp",
+    "total_score": 48.12,
+    "rank": 3,
+    "breakdown": {
+      "satisfaction": 12.82,
+      "value_obtained": 0.41,
+      "budget_efficiency": 10.0,
+      "credibility": 9.89,
+      "avoided_disasters": 15.0
+    }
+  },
+  {
+    "party_id": "customer_2",
+    "party_type": "customer",
+    "name": "GrowthStartup",
+    "total_score": 52.17,
+    "rank": 1,
+    "breakdown": {
+      "satisfaction": 13.58,
+      "value_obtained": 3.89,
+      "budget_efficiency": 10.0,
+      "credibility": 9.7,
+      "avoided_disasters": 15.0
+    }
+  },
+  {
+    "party_id": "customer_3",
+    "party_type": "customer",
+    "name": "SteadyOps",
+    "total_score": 48.53,
+    "rank": 2,
+    "breakdown": {
+      "satisfaction": 12.97,
+      "value_obtained": 0.64,
+      "budget_efficiency": 10.0,
+      "credibility": 9.91,
+      "avoided_disasters": 15.0
+    }
+  }
+]

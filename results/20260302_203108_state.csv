@@ -1,0 +1,5 @@
+turn,startup_name,cash,burn_rate,product_quality,market_traction,team_size,valuation,runway_months,is_alive
+1,Nova AI,500000,50000.0,0.2,0.05,5,2000000,10.0,True
+1,DataForge,500000,50000.0,0.2,0.05,5,2000000,10.0,True
+2,Nova AI,634000.0,66000.0,0.24,0.0752,5,1892448.0,28.82,True
+2,DataForge,492000.0,58000.0,0.21,0.0623,5,1882152.0,25.45,True

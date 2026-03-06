@@ -1,0 +1,31 @@
+{
+  "scenario": "baseline_saas",
+  "max_turns": 8,
+  "model": "claude-sonnet-4-6",
+  "model_pool": ["claude-sonnet-4-6", "gpt-4o", "gemini-2.5-flash"],
+  "temperature": 0.7,
+  "entrepreneurs": [
+    "config/entrepreneur_1.json",
+    "config/entrepreneur_2.json",
+    "config/entrepreneur_3.json"
+  ],
+  "investors": [
+    "config/investor_1.json",
+    "config/investor_2.json",
+    "config/investor_3.json"
+  ],
+  "customers": [
+    "config/customer_1.json",
+    "config/customer_2.json",
+    "config/customer_3.json"
+  ],
+  "starting_cash": 500000,
+  "starting_burn_rate": 50000,
+  "starting_product_quality": 0.2,
+  "starting_market_traction": 0.05,
+  "starting_team_size": 5,
+  "starting_valuation": 2000000,
+  "investor_starting_capital": 5000000,
+  "customer_starting_budget": 200000,
+  "output_dir": "results"
+}
