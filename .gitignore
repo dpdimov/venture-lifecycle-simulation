@@ -5,3 +5,4 @@ __pycache__/
 
 # Unreferenced result runs (incomplete)
 results/20260302_205115_*
+REPORT_narrative.md
